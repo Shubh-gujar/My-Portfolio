@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:aliceblue;
+    color: black;
+    line-height: 1.6;
+    width: 100%;
+    height: 100%;
+}
+h1,h2,h3,p,ul,ol,dl{
+    text-align: center;
+}
+header {
+    background: rgb(0, 0, 250);
+    color: white;
+    padding: 20px ;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+ 
+}
+nav a:hover {
+    color: black;
+    transition: color 0.4s;
+}
+#hero {
+    /* background: url("bg2.jpg") no-repeat center/cover; */
+    padding: 94px 20px ;
+    text-align: center;
+    color:black;
+    background-attachment: fixed;
+    width: 100%;
+    height: 100%;
+}
+button {
+    background:cornflowerblue;
+    border: none;
+    padding: 5px 10px;
+    color: white;
+    font-size: 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    margin: 10px;
+}
+button:hover {
+    transition: transform 0.3s;
+    transform: scale(1.1);
+    background:darkblue;
+}
+button a{
+    color: white;
+    text-decoration: none;
+}
+.progress{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+.card {
+    background:whitesmoke;
+    border-radius: 10px;
+    padding: 20px;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgb(0,255,255);
+}
+img {
+    display: block;
+    margin: 15px auto;
+    border-radius: 50%;
+    border: 3px solid blue;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+th, td {
+    border: 1px solid darkblue;
+    padding: 10px;
+    text-align: center;
+}
+th {
+    background:deepskyblue;
+    color: white;
+}
+form {
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    background:azure;
+    border-radius: 10px;
+    box-shadow: 0 8px 10px rgba(0,0,255,0.5);
+}
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+input:hover{
+    border-color: blue;
+}
+textarea:hover{
+    border-color: blue;
+}
+.contact-info{
+    text-align:center;
+    margin-top:30px;
+}
+.contact-info a{
+    color:#4f7df3;
+    text-decoration:none;
+}
+.contact-info a:hover{
+    text-decoration:underline;
+}
+footer {
+    background:rgb(0, 0, 250);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+footer a {
+    color:aqua;
+    text-decoration: none;
+}
+@media (max-width: 600px) {
+    h1 { font-size: 1.5rem; }
+    #hero { padding: 60px 10px; }
+}
+
